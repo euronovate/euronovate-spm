@@ -29,17 +29,17 @@ let package = Package(
         .binaryTarget(
             name: "ENMobileCoreSDK",
             url: "https://xcframeworks.s3.eu-south-1.amazonaws.com/ENMobileCoreSDK/1.0.0/ENMobileCoreSDK.zip",
-            checksum: "fd83dbfd8fb7cc5f45f388e80d87d047dde12efa68625514fcdb26cdb73f841b"
+            checksum: "24069f51e982b4ef1b27aabe2513b4fb4111d576f98d5846eb95f425c70a8309"
         ),
         .binaryTarget(
             name: "ENMobileSetupSDK",
             url: "https://xcframeworks.s3.eu-south-1.amazonaws.com/ENMobileSetupSDK/1.0.0/ENMobileSetupSDK.zip",
-            checksum: "8dd30ae5840166283d745cefb62c013dbd72f7adbc4e6983de1aa3063b184c5c"
+            checksum: "1ddb5780c18c33ccb170fdd4bf8eb4907a80f39a032115969461b5a9d62c429b"
         ),
         .binaryTarget(
             name: "ENMobileSignatureSDK",
             url: "https://xcframeworks.s3.eu-south-1.amazonaws.com/ENMobileSignatureSDK/1.0.0/ENMobileSignatureSDK.zip",
-            checksum: "9d1fe333a89b1bccdfdb763bfe5dff42cff961d11d7ba62d4a6c0edfa4f772e2"
+            checksum: "184869033df379eadbe1b293b13fc3134677dd60008019097805a443d716e089"
         ),
         .binaryTarget(
             name: "ENLibPdf",
