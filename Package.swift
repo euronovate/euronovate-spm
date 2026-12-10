@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "ENMobileSDK",
+    name: "ENMobileSignatureSDK",
     platforms: [
         .iOS(.v15)
     ],
